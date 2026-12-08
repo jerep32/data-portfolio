@@ -17,7 +17,7 @@ Hi, I'm Jere. I'm building a career in **data engineering**, and this repo colle
 | [Investigate a Dataset: Medical Appointment No-Shows](link) | Cleaning and exploratory analysis of Brazilian medical appointment data to find what factors predict missed appointments | Python, pandas, Matplotlib, Jupyter |
 | [Analyze A/B Test Results](link) | Statistical analysis of an A/B test to recommend whether to launch a change | Python, pandas, statistics, Jupyter |
 
-More projects coming as I build out my data engineering skills. [youtube.com].(link) 
+More projects coming as I build out my data engineering skills.
 
 ## Contact
 
