@@ -22,4 +22,4 @@ More projects coming as I build out my data engineering skills.
 ## Contact
 
 - LinkedIn: [your link]
-- Email: [your email]
+- Email: jere.p.williams@outlook.com
