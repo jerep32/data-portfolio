@@ -1,2 +1,25 @@
-# data-portfolio
-Data Analytics and Data Engineering Projects
+# Data Portfolio
+
+Hi, I'm Jere. I'm building a career in **data engineering**, and this repo collects my data projects.
+
+## About me
+
+- Almost 11 years of experience in technical field work, now moving into data engineering
+- Studying for a B.S. in Data Analytics at Western Governors University, with a planned M.S. in Data Analytics focused on data engineering
+- **Certifications:** AWS Certified Cloud Practitioner · CompTIA Data+ · CompTIA Project+ · Microsoft PL-300
+
+**Skills:** Python (pandas, NumPy, Matplotlib) · SQL · Jupyter · Git · AWS fundamentals
+
+## Projects
+
+| Project | What it shows | Tools |
+|---|---|---|
+| [Investigate a Dataset: Medical Appointment No-Shows](link) | Cleaning and exploratory analysis of Brazilian medical appointment data to find what factors predict missed appointments | Python, pandas, Matplotlib, Jupyter |
+| [Analyze A/B Test Results](link) | Statistical analysis of an A/B test to recommend whether to launch a change | Python, pandas, statistics, Jupyter |
+
+More projects coming as I build out my data engineering skills. [youtube.com].(link) 
+
+## Contact
+
+- LinkedIn: [your link]
+- Email: [your email]
