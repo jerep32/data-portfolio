@@ -21,5 +21,5 @@ More projects coming as I build out my data engineering skills.
 
 ## Contact
 
-- LinkedIn: [your link]
+- LinkedIn: [LinkedIn](https://www.linkedin.com/in/jere-williams2/)
 - Email: jere.p.williams@outlook.com
